@@ -1,0 +1,6 @@
+# Test/debug files
+Test-TouchToggle.ps1
+
+# Old files (before rename)
+TouchToggle.ps1
+Launch-TouchToggle.vbs
